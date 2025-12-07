@@ -1,0 +1,1855 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <meta name="description" content="Trang cá nhân của Trần Chí Kiên - Sinh viên Công Nghệ Thông Tin, yêu thích khám phá và trải nghiệm cuộc sống" />
+  <meta name="keywords" content="Trần Chí Kiên, portfolio, IT, developer, Thái Nguyên" />
+  <meta name="author" content="Trần Chí Kiên" />
+  <meta name="theme-color" content="#ff33e0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.facebook.com/kientrch.18" />
+  <meta property="og:title" content="Trần Chí Kiên - Trang cá nhân" />
+  <meta property="og:description" content="Trang cá nhân của Trần Chí Kiên - Sinh viên Công Nghệ Thông Tin, yêu thích khám phá và trải nghiệm cuộc sống" />
+  <meta property="og:image" content="https://yourwebsite.com/images/portrait.jpg" />
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://yourwebsite.com/" />
+  <meta property="twitter:title" content="Trần Chí Kiên - Trang cá nhân" />
+  <meta property="twitter:description" content="Trang cá nhân của Trần Chí Kiên - Sinh viên Công Nghệ Thông Tin, yêu thích khám phá và trải nghiệm cuộc sống" />
+  <meta property="twitter:image" content="https://yourwebsite.com/images/portrait.jpg" />
+  <title>Trần Chí Kiên - Trang cá nhân</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" integrity="sha512-ZKX+BvQihRJPA8CROKBhDNvoc2aDMOdAlcm7TUQY+35XYtrd3yh95QOOhsPDQY9QrzKEZwiqGUpIC4xyuIMSYEg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+
+    * {
+      box-sizing: border-box;
+    }
+
+    :root {
+      --primary-color: #ff33e0;
+      --secondary-color: #ff66cc;
+      --accent-color: #ff8ef9;
+      --text-color: #f0f0f5;
+      --bg-gradient: linear-gradient(135deg, #667eea, #764ba2);
+      --card-bg: rgba(0,0,0,0.3);
+      --header-bg: rgba(0,0,0,0.4);
+    }
+
+    [data-theme="light"] {
+      --primary-color: #e91e63;
+      --secondary-color: #f06292;
+      --accent-color: #f8bbd9;
+      --text-color: #333;
+      --bg-gradient: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+      --card-bg: rgba(255,255,255,0.9);
+      --header-bg: rgba(255,255,255,0.9);
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg-gradient);
+      background-size: 200% 200%;
+      animation: gradientShift 10s ease infinite;
+      color: var(--text-color);
+      line-height: 1.7;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      transition: all 0.3s ease;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Navigation */
+    .nav-container {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: var(--header-bg);
+      backdrop-filter: blur(10px);
+      transition: all 0.3s ease;
+    }
+
+    .nav-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .nav-logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary-color);
+      text-decoration: none;
+    }
+
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      gap: 2rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-menu a {
+      color: var(--text-color);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+      position: relative;
+    }
+
+    .nav-menu a:hover {
+      color: var(--primary-color);
+    }
+
+    .nav-menu a::after {
+      content: '';
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--primary-color);
+      transition: width 0.3s ease;
+    }
+
+    .nav-menu a:hover::after {
+      width: 100%;
+    }
+
+    .theme-toggle {
+      background: none;
+      border: 2px solid var(--primary-color);
+      color: var(--primary-color);
+      padding: 0.5rem;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-size: 1.2rem;
+    }
+
+    .theme-toggle:hover {
+      background: var(--primary-color);
+      color: white;
+      transform: rotate(180deg);
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: var(--primary-color);
+      color: white;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+      z-index: 1000;
+      border: none;
+      font-size: 1.2rem;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .back-to-top:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(255, 51, 224, 0.4);
+    }
+
+    header {
+      background: var(--header-bg);
+      color: var(--text-color);
+      padding: 6rem 1rem 4rem 1rem;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Typing Animation */
+    .typing-container {
+      display: inline-block;
+    }
+
+    .typing-text {
+      overflow: hidden;
+      border-right: 3px solid var(--primary-color);
+      white-space: nowrap;
+      animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+
+    @keyframes blink-caret {
+      from, to { border-color: transparent; }
+      50% { border-color: var(--primary-color); }
+    }
+
+    header h1 {
+      font-weight: 700;
+      font-size: 3.6rem;
+      margin: 0.2rem 0;
+      letter-spacing: 3px;
+      color: var(--text-color);
+      text-shadow:
+        0 0 8px var(--accent-color),
+        0 0 15px var(--accent-color),
+        0 0 30px var(--secondary-color),
+        0 0 40px var(--secondary-color),
+        0 0 70px var(--secondary-color),
+        0 0 80px var(--secondary-color),
+        0 0 100px var(--secondary-color);
+      animation: glow 2.5s ease-in-out infinite alternate;
+    }
+    @keyframes glow {
+      from {
+        text-shadow:
+        0 0 8px var(--accent-color),
+        0 0 15px var(--accent-color),
+        0 0 30px var(--secondary-color),
+        0 0 40px var(--secondary-color),
+        0 0 70px var(--secondary-color),
+        0 0 80px var(--secondary-color),
+        0 0 100px var(--secondary-color);
+      }
+      to {
+        text-shadow:
+        0 0 20px var(--primary-color),
+        0 0 30px var(--primary-color),
+        0 0 40px var(--primary-color),
+        0 0 50px var(--primary-color),
+        0 0 80px var(--primary-color),
+        0 0 90px var(--primary-color),
+        0 0 130px var(--primary-color);
+      }
+    }
+
+    header p {
+      font-weight: 400;
+      font-size: 1.3rem;
+      max-width: 650px;
+      margin: 1rem auto 0 auto;
+      color: var(--text-color);
+      text-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+    }
+
+    main {
+      max-width: 960px;
+      margin: 3rem auto 4rem auto;
+      padding: 0 1.2rem;
+      background: var(--card-bg);
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+      color: var(--text-color);
+    }
+
+    section {
+      margin-bottom: 3.5rem;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+      border-left: 5px solid var(--primary-color);
+      padding-left: 1rem;
+      position: relative;
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    section.fade-in.visible {
+      animation: fadeIn 1s ease-out forwards;
+    }
+
+    section.slide-up.visible {
+      animation: slideUp 1s ease-out forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    section h2 {
+      color: var(--secondary-color);
+      border-bottom: 3px solid var(--primary-color);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1.3rem;
+      font-weight: 700;
+      font-size: 2rem;
+      text-shadow: 0 0 8px var(--primary-color);
+      position: relative;
+      z-index: 1;
+    }
+
+    section h2::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 40px;
+      height: 5px;
+      background: linear-gradient(to right, var(--primary-color), var(--accent-color));
+      border-radius: 5px;
+      opacity: 0.8;
+      z-index: -1;
+    }
+
+    ul {
+      list-style-type: none;
+      padding-left: 0;
+      margin: 0;
+    }
+
+    ul li {
+      padding: 0.35rem 0;
+      font-weight: 500;
+      font-size: 1.1rem;
+      color: #f7f7fb;
+      transition: transform 0.3s ease, color 0.3s ease;
+    }
+
+    ul li:hover {
+      color: var(--accent-color);
+      transform: translateX(10px);
+    }
+
+    /* Skills Progress Bars */
+    .skills-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .skill-item {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 1.5rem;
+      border-radius: 15px;
+      border: 2px solid var(--primary-color);
+      transition: all 0.3s ease;
+    }
+
+    .skill-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(255, 51, 224, 0.3);
+    }
+
+    .skill-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    .skill-name {
+      font-weight: 600;
+      color: var(--text-color);
+      font-size: 1.1rem;
+    }
+
+    .skill-percentage {
+      color: var(--primary-color);
+      font-weight: 700;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 10px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 5px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+      border-radius: 5px;
+      width: 0;
+      transition: width 2s ease-in-out;
+      position: relative;
+    }
+
+    .progress-fill::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      animation: shimmer 2s infinite;
+    }
+
+    @keyframes shimmer {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(100%); }
+    }
+
+    /* Timeline */
+    .timeline {
+      position: relative;
+      padding: 2rem 0;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 20px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: var(--primary-color);
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 2rem;
+      padding-left: 60px;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: 12px;
+      top: 0;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--primary-color);
+      border: 4px solid var(--card-bg);
+      box-shadow: 0 0 0 4px var(--primary-color);
+    }
+
+    .timeline-content {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 1.5rem;
+      border-radius: 15px;
+      border-left: 4px solid var(--primary-color);
+      transition: all 0.3s ease;
+    }
+
+    .timeline-content:hover {
+      transform: translateX(10px);
+      box-shadow: 0 5px 20px rgba(255, 51, 224, 0.3);
+    }
+
+    .timeline-date {
+      color: var(--primary-color);
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .timeline-title {
+      color: var(--text-color);
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .timeline-description {
+      color: var(--text-color);
+      opacity: 0.8;
+    }
+
+    a.social-link {
+      margin-right: 1rem;
+      color: var(--secondary-color);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease, transform 0.3s ease;
+      text-shadow: 0 0 8px var(--primary-color);
+    }
+
+    a.social-link:hover, a.social-link:focus {
+      color: var(--primary-color);
+      text-decoration: underline;
+      outline: none;
+      text-shadow: 0 0 16px var(--primary-color);
+      transform: scale(1.2);
+    }
+
+    a.email-link {
+      color: #ff99dd;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    a.email-link:hover, a.email-link:focus {
+      color: var(--primary-color);
+      text-decoration: underline;
+    }
+
+    /* Music Player */
+    .music-player {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border: 2px solid var(--primary-color);
+      text-align: center;
+    }
+
+
+    .music-controls {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .music-btn-link {
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .music-btn {
+      background: var(--primary-color);
+      color: white;
+      border: none;
+      padding: 0.8rem;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+    }
+
+    .music-btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 5px 15px rgba(255, 51, 224, 0.4);
+      background: var(--secondary-color);
+    }
+
+    .music-btn-link:hover .music-btn {
+      transform: scale(1.1);
+      box-shadow: 0 5px 15px rgba(255, 51, 224, 0.4);
+      background: var(--secondary-color);
+    }
+
+    .music-info {
+      margin-bottom: 1rem;
+    }
+
+    .music-title {
+      font-weight: 600;
+      color: var(--text-color);
+      margin-bottom: 0.5rem;
+    }
+
+    .music-artist {
+      color: var(--secondary-color);
+      font-size: 0.9rem;
+    }
+
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: var(--bg-gradient);
+      box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.4);
+      font-size: 1rem;
+      color: var(--text-color);
+      letter-spacing: 0.05em;
+      user-select: none;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+      color: #fff;
+      font-weight: 700;
+      padding: 0.8rem 2.4rem;
+      border-radius: 40px;
+      text-decoration: none;
+      box-shadow: 0 8px 25px rgba(255, 51, 224, 0.5);
+      transition: background 0.4s ease, box-shadow 0.4s ease, transform 0.4s ease;
+      margin-top: 1.2rem;
+      font-size: 1.2rem;
+      letter-spacing: 0.05em;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    .cta-button:hover, .cta-button:focus {
+      background: linear-gradient(135deg, var(--accent-color), var(--primary-color));
+      box-shadow: 0 12px 40px rgba(255, 142, 249, 1);
+      transform: scale(1.1);
+    }
+
+    #personal-info {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    #personal-info .portrait {
+      flex-shrink: 0;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid var(--primary-color);
+      box-shadow: 0 5px 30px rgba(255, 51, 224, 0.8);
+      transition: transform 0.4s ease;
+      cursor: pointer;
+    }
+
+    #personal-info .portrait:hover {
+      transform: scale(1.05) rotate(5deg);
+      box-shadow: 0 8px 40px rgba(255, 51, 224, 1);
+    }
+
+    #personal-info .info-content {
+      flex: 1;
+      min-width: 260px;
+      color: #f9f9ff;
+      font-size: 1.1rem;
+    }
+
+    #personal-info ul li {
+      padding: 0.3rem 0;
+      font-weight: 600;
+      color: #fce4ff;
+      text-shadow: 0 1px 2px rgba(255, 51, 224, 0.8);
+    }
+
+    #hobbies {
+      background: rgba(255, 255, 255, 0.1);
+      border: 2px solid var(--primary-color);
+      border-radius: 20px;
+      padding: 2rem 2.5rem 2.5rem 2.5rem;
+      box-shadow: 0 0 40px rgba(255, 51, 224, 0.5);
+      user-select: none;
+    }
+
+    #hobbies .hobby-columns {
+      display: flex;
+      gap: 3rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+
+    #hobbies .column {
+      flex: 1 1 45%;
+      min-width: 250px;
+      color: var(--accent-color);
+      font-weight: 600;
+      text-shadow: 0 0 8px var(--secondary-color);
+      font-size: 1.1rem;
+    }
+
+    #hobbies ul {
+      padding-left: 1.4rem;
+    }
+
+    #hobbies ul li {
+      list-style-type: disc;
+      padding: 0.3rem 0;
+      transition: color 0.25s ease;
+    }
+
+    #hobbies ul li:hover {
+      color: var(--secondary-color);
+      cursor: default;
+    }
+
+    #hobbies .images {
+      display: flex;
+      gap: 1.6rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    #hobbies .images img {
+      width: 140px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(255,51,224,0.5);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+      cursor: pointer;
+      border: 2px solid transparent;
+    }
+
+    #hobbies .images img:hover {
+      transform: scale(1.08) rotate(3deg);
+      box-shadow: 0 12px 30px rgba(255, 99, 222, 1);
+      border-color: var(--secondary-color);
+    }
+
+    section p {
+      font-size: 1.1rem;
+      font-weight: 500;
+      line-height: 1.5;
+      color: var(--text-color);
+      text-shadow: 0 0 8px rgba(255, 102, 204, 0.7);
+      max-width: 720px;
+    }
+
+    .project-link {
+      color: var(--secondary-color);
+      font-weight: 700;
+      text-decoration: none;
+      position: relative;
+    }
+
+    .project-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+      transition: height 0.3s ease;
+      border-radius: 2px;
+    }
+
+    .project-link:hover::after, .project-link:focus::after {
+      height: 6px;
+      outline: none;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: rgba(255,255,255,0.1);
+      border-radius: 10px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--primary-color);
+      border-radius: 10px;
+      transition: background 0.3s ease;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--secondary-color);
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 500px;
+      margin: 1.5rem auto;
+    }
+
+    input, textarea {
+      padding: 0.8rem;
+      border: 2px solid var(--primary-color);
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--text-color);
+      font-family: 'Poppins', sans-serif;
+      font-size: 1rem;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    input:focus, textarea:focus {
+      border-color: var(--secondary-color);
+      box-shadow: 0 0 10px rgba(255, 51, 224, 0.5);
+      outline: none;
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    /* Mobile Navigation */
+    .mobile-menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--text-color);
+      font-size: 1.5rem;
+      cursor: pointer;
+      padding: 0.5rem;
+    }
+
+    @media only screen and (max-width: 768px) {
+      /* Navigation */
+      .mobile-menu-toggle {
+        display: block;
+        min-width: 44px;
+        min-height: 44px;
+      }
+
+      .nav-menu {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 70px);
+        background: var(--card-bg);
+        backdrop-filter: blur(10px);
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        padding-top: 2rem;
+        transition: left 0.3s ease;
+        z-index: 999;
+        overflow-y: auto;
+      }
+
+      .nav-menu.active {
+        left: 0;
+      }
+
+      .nav-menu li {
+        margin: 0.8rem 0;
+        width: 100%;
+      }
+
+      .nav-menu a {
+        font-size: 1.1rem;
+        padding: 1rem 2rem;
+        display: block;
+        width: 100%;
+        text-align: center;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .nav-content {
+        padding: 0.8rem 1rem;
+      }
+
+      /* Header */
+      header {
+        padding: 4rem 1rem 2.5rem 1rem;
+      }
+
+      header h1 {
+        font-size: 2.5rem;
+        letter-spacing: 1.5px;
+        line-height: 1.2;
+      }
+
+      header p {
+        font-size: 1rem;
+        padding: 0 0.5rem;
+        line-height: 1.6;
+      }
+
+      /* Main content */
+      main {
+        margin: 1.5rem auto 2.5rem auto;
+        padding: 0 0.8rem;
+        border-radius: 15px;
+      }
+
+      /* Personal info */
+      #personal-info {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1.2rem;
+        padding: 1rem 0.5rem;
+      }
+
+      #personal-info .portrait {
+        width: 130px;
+        height: 130px;
+        border-width: 3px;
+      }
+
+      #personal-info .info-content {
+        margin-top: 0;
+        min-width: auto;
+        width: 100%;
+        font-size: 0.95rem;
+      }
+
+      #personal-info ul li {
+        padding: 0.4rem 0;
+        font-size: 0.95rem;
+        line-height: 1.5;
+      }
+
+      #personal-info .social-link {
+        display: inline-block;
+        margin: 0 0.3rem;
+        font-size: 0.9rem;
+      }
+
+      /* Skills */
+      .skills-container {
+        grid-template-columns: 1fr;
+        gap: 1.2rem;
+      }
+
+      .skill-item {
+        padding: 1rem;
+      }
+
+      .skill-name {
+        font-size: 1rem;
+      }
+
+      .skill-percentage {
+        font-size: 0.9rem;
+      }
+
+      /* Timeline */
+      .timeline::before {
+        left: 15px;
+      }
+
+      .timeline-item {
+        padding-left: 50px;
+        margin-bottom: 1.5rem;
+      }
+
+      .timeline-item::before {
+        left: 8px;
+        width: 16px;
+        height: 16px;
+      }
+
+      .timeline-content {
+        padding: 1.2rem;
+      }
+
+      /* Hobbies */
+      #hobbies {
+        padding: 1.2rem;
+        margin: 0 -0.3rem;
+        border-radius: 15px;
+      }
+
+      #hobbies h2 {
+        font-size: 1.7rem;
+        margin-bottom: 1rem;
+      }
+
+      #hobbies .hobby-columns {
+        flex-direction: column;
+        gap: 1.2rem;
+      }
+
+      #hobbies .column {
+        flex: 1 1 100%;
+        min-width: auto;
+        font-size: 1rem;
+      }
+
+      #hobbies ul li {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        padding: 0.4rem 0;
+      }
+
+      #hobbies .images {
+        gap: 0.8rem;
+        justify-content: center;
+        margin-top: 1rem;
+      }
+
+      #hobbies .images img {
+        width: calc(50% - 0.4rem);
+        height: 90px;
+        min-width: 110px;
+        border-radius: 12px;
+      }
+
+      /* Music player */
+      .music-player {
+        padding: 1rem;
+        margin: 1.2rem 0;
+      }
+
+      .music-info {
+        margin-bottom: 0.8rem;
+      }
+
+      .music-title {
+        font-size: 1rem;
+      }
+
+      .music-artist {
+        font-size: 0.85rem;
+      }
+
+      .music-controls {
+        gap: 0.6rem;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .music-btn-link {
+        min-width: 50px;
+        min-height: 50px;
+      }
+
+      .music-btn {
+        padding: 0.7rem;
+        font-size: 1rem;
+        min-width: 50px;
+        min-height: 50px;
+      }
+
+      .music-player p {
+        font-size: 0.85rem;
+        margin-top: 0.8rem;
+      }
+
+
+
+      /* Form */
+      form {
+        max-width: 100%;
+        margin: 1rem auto;
+        gap: 0.8rem;
+      }
+
+      input, textarea {
+        padding: 0.9rem;
+        font-size: 16px; /* Prevent zoom on iOS */
+        border-radius: 8px;
+        width: 100%;
+        box-sizing: border-box;
+      }
+
+      textarea {
+        min-height: 120px;
+        resize: vertical;
+      }
+
+      /* Buttons */
+      .cta-button {
+        padding: 1rem 2rem;
+        font-size: 1.1rem;
+        width: 100%;
+        text-align: center;
+      }
+
+      /* Back to top */
+      .back-to-top {
+        bottom: 1.5rem;
+        right: 1.5rem;
+        width: 45px;
+        height: 45px;
+        font-size: 1rem;
+      }
+
+      /* Cards */
+      .card {
+        padding: 1.2rem;
+        margin-bottom: 1.5rem;
+      }
+
+      /* Section spacing */
+      section {
+        margin-bottom: 2rem;
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+      }
+
+      section h2 {
+        font-size: 1.6rem;
+        margin-bottom: 0.8rem;
+        padding-bottom: 0.3rem;
+      }
+
+      section p {
+        font-size: 0.95rem;
+        line-height: 1.7;
+        margin-bottom: 0.8rem;
+      }
+
+      /* Timeline improvements */
+      .timeline-content {
+        font-size: 0.9rem;
+      }
+
+      .timeline-title {
+        font-size: 1.1rem;
+      }
+
+      .timeline-date {
+        font-size: 0.85rem;
+      }
+    }
+
+    @media only screen and (max-width: 480px) {
+      /* Extra small devices */
+      header {
+        padding: 3.5rem 0.8rem 2rem 0.8rem;
+      }
+
+      header h1 {
+        font-size: 2rem;
+        letter-spacing: 1px;
+        line-height: 1.1;
+      }
+
+      header p {
+        font-size: 0.95rem;
+        padding: 0 0.3rem;
+      }
+
+      main {
+        margin: 1rem auto 2rem auto;
+        padding: 0 0.6rem;
+      }
+
+      #personal-info {
+        padding: 0.8rem 0.3rem;
+      }
+
+      #personal-info .portrait {
+        width: 110px;
+        height: 110px;
+      }
+
+      #personal-info .info-content {
+        font-size: 0.9rem;
+      }
+
+      #personal-info ul li {
+        font-size: 0.9rem;
+        padding: 0.3rem 0;
+      }
+
+      #hobbies {
+        padding: 1rem;
+      }
+
+      #hobbies h2 {
+        font-size: 1.5rem;
+      }
+
+      #hobbies .images img {
+        width: calc(50% - 0.3rem);
+        height: 80px;
+        min-width: 90px;
+      }
+
+      .timeline-item {
+        padding-left: 40px;
+      }
+
+      .timeline-item::before {
+        left: 6px;
+        width: 14px;
+        height: 14px;
+      }
+
+      .timeline-content {
+        padding: 1rem;
+      }
+
+      .skill-item {
+        padding: 1rem;
+      }
+
+
+      .cta-button {
+        padding: 0.9rem 1.5rem;
+        font-size: 0.95rem;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      section h2 {
+        font-size: 1.5rem;
+      }
+
+      section p {
+        font-size: 0.9rem;
+      }
+
+      .back-to-top {
+        bottom: 1rem;
+        right: 1rem;
+        width: 40px;
+        height: 40px;
+      }
+    }
+
+    @media only screen and (max-width: 360px) {
+      /* Very small devices */
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      header p {
+        font-size: 0.9rem;
+      }
+
+      #personal-info .portrait {
+        width: 100px;
+        height: 100px;
+      }
+
+      #hobbies .images img {
+        width: 100%;
+        height: 80px;
+        margin-bottom: 0.5rem;
+      }
+
+      .cta-button {
+        padding: 0.8rem 1.2rem;
+        font-size: 0.9rem;
+      }
+
+      section h2 {
+        font-size: 1.6rem;
+      }
+    }
+
+    /* Touch-friendly improvements */
+    @media (hover: none) and (pointer: coarse) {
+      /* Disable hover effects on touch devices */
+      .nav-menu a:hover::after,
+      ul li:hover,
+      .skill-item:hover,
+      .timeline-content:hover,
+      .cta-button:hover,
+      #personal-info .portrait:hover,
+      #hobbies .images img:hover {
+        transform: none;
+      }
+
+      /* Increase touch targets */
+      .nav-menu a,
+      .cta-button,
+      .music-btn,
+      .theme-toggle,
+      .back-to-top,
+      .mobile-menu-toggle {
+        min-height: 44px;
+        min-width: 44px;
+      }
+
+      /* Better touch feedback */
+      .nav-menu a:active,
+      .cta-button:active,
+      .music-btn:active,
+      .theme-toggle:active,
+      .back-to-top:active,
+      .mobile-menu-toggle:active {
+        transform: scale(0.95);
+        transition: transform 0.1s ease;
+        opacity: 0.8;
+      }
+
+      /* Improve scrolling */
+      body {
+        -webkit-overflow-scrolling: touch;
+      }
+    }
+
+    /* Performance optimizations for mobile */
+    @media only screen and (max-width: 768px) {
+      /* Reduce animations on mobile for better performance */
+      * {
+        animation-duration: 0.3s !important;
+        transition-duration: 0.2s !important;
+      }
+
+      /* Optimize background animations */
+      body {
+        background-size: 100% 100%;
+        animation: none;
+      }
+
+      /* Reduce shadow complexity */
+      .card,
+      .skill-item,
+      .timeline-content,
+
+      /* Optimize text shadows */
+      header h1,
+      section h2,
+      .skill-name,
+      .timeline-title {
+        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+      }
+
+      /* Reduce gradient complexity */
+      .cta-button {
+        background: var(--primary-color);
+      }
+
+      .cta-button:hover {
+        background: var(--secondary-color);
+      }
+    }
+
+    /* Prevent horizontal scroll on mobile */
+    body {
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    /* Optimize images for mobile */
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Better form handling on mobile */
+    input[type="email"],
+    input[type="text"],
+    textarea {
+      -webkit-appearance: none;
+      appearance: none;
+      border-radius: 10px;
+    }
+
+    /* Prevent zoom on input focus (iOS) */
+    @media screen and (max-width: 768px) {
+      input[type="text"],
+      input[type="email"],
+      textarea {
+        font-size: 16px !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav-container">
+    <div class="nav-content">
+      <a href="#" class="nav-logo">TCK</a>
+      <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#personal-info">Giới thiệu</a></li>
+        <li><a href="#education">Học vấn</a></li>
+        <li><a href="#skills">Kỹ năng</a></li>
+        <li><a href="#hobbies">Sở thích</a></li>
+        <li><a href="#cta">Liên hệ</a></li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light theme">
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <header>
+    <div class="typing-container">
+      <h1 class="typing-text">Trần Chí Kiên</h1>
+    </div>
+    <p>Xin chào! Mình là Trần Chí Kiên, một người yêu thích khám phá và trải nghiệm cuộc sống.</p>
+  </header>
+
+  <main>
+    <section id="personal-info" class="fade-section fade-in">
+      <img src="images/portrait.jpg" alt="Ảnh chân dung Trần Chí Kiên" class="portrait" />
+      <div class="info-content">
+        <h2>Thông tin cá nhân</h2>
+        <ul>
+          <li><strong>Họ tên:</strong> Trần Chí Kiên</li>
+          <li><strong>Năm sinh:</strong> 2005</li>
+          <li><strong>Quê quán:</strong> Thái Nguyên, Việt Nam</li>
+          <li><strong>Email:</strong> <a href="mailto:tranchikienk39@gmail.com" class="email-link">tranchikienk39@gmail.com</a></li>
+          <li><strong>Số điện thoại:</strong> +84 348993201</li>
+          <li><strong>Liên kết mạng xã hội:</strong>
+            <a href="https://www.facebook.com/share/12Jkpb4afVd/" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">Facebook</a> | 
+            <a href="https://zalo.me/0348993201" class="social-link" aria-label="Zalo" target="_blank" rel="noopener noreferrer">Zalo</a> | 
+            <a href="https://line.me/yourprofile" class="social-link" aria-label="Line" target="_blank" rel="noopener noreferrer">Line</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education" class="fade-section slide-up card">
+      <h2>Học vấn</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="timeline-date">2023 - 2026</div>
+            <div class="timeline-title">Cao Đẳng Anh Quốc BTEC FPT</div>
+            <div class="timeline-description">Chuyên ngành Công Nghệ Thông Tin</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="timeline-date">2020 - 2023</div>
+            <div class="timeline-title">Trường PT Vùng Cao Việt Bắc</div>
+            <div class="timeline-description">Trung học phổ thông</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="fade-section fade-in card">
+      <h2>Kỹ năng</h2>
+      <div class="skills-container">
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Thể thao</span>
+            <span class="skill-percentage">85%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="85"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Nấu nướng</span>
+            <span class="skill-percentage">90%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="90"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Sửa chữa điện tử</span>
+            <span class="skill-percentage">95%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="95"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Chụp ảnh</span>
+            <span class="skill-percentage">80%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="80"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Du lịch phượt</span>
+            <span class="skill-percentage">88%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="88"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Phụ giúp gia đình</span>
+            <span class="skill-percentage">100%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="100"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hobbies" class="fade-section slide-up">
+      <h2>Sở thích</h2>
+      <div class="hobby-columns" aria-label="Các sở thích chia làm hai cột">
+        <div class="column">
+          <ul>
+            <li>Nghe nhạc: Thích nghe các bản nhạc Lyrics, Remix.</li>
+            <li>Xem phim: Fan của các bộ phim hành động và khoa học viễn tưởng.</li>
+            <li>Du lịch: Thích khám phá các cung đường núi bằng xe máy.</li>
+          </ul>
+        </div>
+        <div class="column">
+          <ul>
+            <li>Đam mê xe JDM: Yêu thích những chiếc xe Nhật như Nissan Skyline hay Toyota Supra.</li>
+            <li>Chụp ảnh: Chụp ảnh phong cảnh để lưu giữ những khoảnh khắc đẹp.</li>
+            <li>Ngủ: Thích tận hưởng những giấc ngủ trưa để nạp năng lượng.</li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Music Player -->
+      <div class="music-player">
+        <div class="music-info">
+          <div class="music-title">Bài hát yêu thích</div>
+          <div class="music-artist">Chọn bài hát để nghe</div>
+        </div>
+        <div class="music-controls">
+          <a href="https://www.youtube.com/watch?v=nbi4SOu4pTw" target="_blank" rel="noopener noreferrer" class="music-btn-link" aria-label="Phát bài hát 1 trên YouTube">
+            <button class="music-btn" type="button">
+              <i class="fas fa-play"></i>
+            </button>
+          </a>
+          <a href="https://www.youtube.com/watch?v=1hQnTJLkVlc" target="_blank" rel="noopener noreferrer" class="music-btn-link" aria-label="Phát bài hát 2 trên YouTube">
+            <button class="music-btn" type="button">
+              <i class="fas fa-play"></i>
+            </button>
+          </a>
+          <a href="https://www.youtube.com/watch?v=HVD_fk5tslQ" target="_blank" rel="noopener noreferrer" class="music-btn-link" aria-label="Phát bài hát 3 trên YouTube">
+            <button class="music-btn" type="button">
+              <i class="fas fa-play"></i>
+            </button>
+          </a>
+        </div>
+        <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8; color: var(--text-color);">
+          <i class="fas fa-info-circle"></i> Click vào nút để mở video trên YouTube
+        </p>
+      </div>
+
+      <div class="images" aria-label="Ảnh minh họa sở thích">
+        <a href="images/hobbies/music.png" data-lightbox="hobbies" data-title="Nghe nhạc">
+          <img src="images/hobbies/music.png" alt="Nghe nhạc" title="Nghe nhạc" loading="lazy" />
+        </a>
+        <a href="images/hobbies/movie.png" data-lightbox="hobbies" data-title="Xem phim">
+          <img src="images/hobbies/movie.png" alt="Xem phim" title="Xem phim" loading="lazy" />
+        </a>
+        <a href="images/hobbies/travel.png" data-lightbox="hobbies" data-title="Du lịch xe máy">
+          <img src="images/hobbies/travel.png" alt="Du lịch xe máy" title="Du lịch xe máy" loading="lazy" />
+        </a>
+        <a href="images/hobbies/jdm.png" data-lightbox="hobbies" data-title="Xe JDM">
+          <img src="images/hobbies/jdm.png" alt="Xe JDM" title="Xe JDM" loading="lazy" />
+        </a>
+      </div>
+    </section>
+
+    <section id="interesting-facts" class="fade-section fade-in card">
+      <h2>Những điều thú vị về tôi</h2>
+      <p>Hồi nhỏ, mình có thể dành thời gian cả ngày để chế cháo đồ điện tử!</p>
+      <p>Mình hướng nội, lâu lâu hướng lung tung</p>
+    </section>
+
+    <section id="favorite-quotes" class="fade-section slide-up card">
+      <h2>Câu nói yêu thích</h2>
+      <p>"Trở về nhà không cần quá nhanh, chỉ cần an toàn. Yêu đương không cần quá vội chỉ cần đúng người."</p>
+      <p>"Anh không phải boy phố không biết cầm thuốc lá, không biết cầm phóng hợi, đi đua giống mấy ảnh. Anh chỉ biết cầm đũa nấu phụ bố mẹ nấu bữa ăn thôi em có chịu không?"</p>
+    </section>
+
+    <section id="inspirational-quote" class="fade-section fade-in card">
+      <h2>Câu nói truyền cảm hứng</h2>
+      <p>"Bạn sẽ không bao giờ quay lại hồi trẻ nữa. Hãy đi nơi bạn muốn, gặp người bạn yêu và làm những điều hạnh phúc."</p>
+    </section>
+
+    <section id="strengths" class="fade-section slide-up card">
+      <h2>Điểm mạnh</h2>
+      <p>Có thể mày mò sửa chữa các thiết bị đồ điện hoặc bất kỳ thứ gì.</p>
+    </section>
+
+    <section id="cta" class="fade-section fade-in">
+      <h2>Liên hệ</h2>
+      <p>Hãy gửi lời nhắn cho mình qua form dưới đây hoặc theo dõi mình trên mạng xã hội!</p>
+      <form id="contact-form">
+        <input type="text" name="name" placeholder="Tên của bạn" required>
+        <input type="email" name="email" placeholder="Email của bạn" required>
+        <textarea name="message" placeholder="Lời nhắn của bạn" required></textarea>
+        <button type="submit" class="cta-button" tabindex="0">Gửi lời nhắn</button>
+      </form>
+    </section>
+
+    <section id="comments" class="fade-section slide-up card">
+      <h2>Cảm nhận về mình</h2>
+      <p>Hãy chia sẻ suy nghĩ hoặc góp ý về mình qua Google Form nhé!</p>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSf0IuZrP0lR6RNDupYju2PRSgKFa5_2C-ZCVkIZdlCD0c0TFA/viewform?usp=sharing&ouid=116343636611729570055" class="cta-button" tabindex="0" target="_blank" rel="noopener noreferrer">Chia sẻ cảm nhận</a>
+    </section>
+
+    <section id="message" class="fade-section slide-up card">
+      <h2>Lời nhắn gửi</h2>
+      <p>"Cảm ơn bạn đã ghé thăm, hy vọng chúng ta có thể kết nối và chia sẻ nhiều hơn!"</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2024 Trần Chí Kiên. All rights reserved.
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js" integrity="sha512-k2GFCTbp9rQU412BStrcD/rlwv1PYec9SNrkbRlo4eYp5k3vqJ5X0VqJ5Y0J5Y0J5Y0J5Y0J5Y0J5Y0J5Y0J5Y0==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+  <script>
+    // Animation on scroll: fade in sections
+    document.addEventListener('DOMContentLoaded', function() {
+      const faders = document.querySelectorAll('.fade-section');
+      const appearOptions = {
+        threshold: 0.15,
+        rootMargin: "0px 0px -50px 0px"
+      };
+
+      const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) {
+            return;
+          } else {
+            entry.target.classList.add('visible');
+            appearOnScroll.unobserve(entry.target);
+          }
+        });
+      }, appearOptions);
+
+      faders.forEach(fader => {
+        appearOnScroll.observe(fader);
+      });
+
+      // Skills progress bars animation
+      const skillObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const progressBars = entry.target.querySelectorAll('.progress-fill');
+            progressBars.forEach(bar => {
+              const width = bar.getAttribute('data-width');
+              setTimeout(() => {
+                bar.style.width = width + '%';
+              }, 500);
+            });
+            skillObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+
+      const skillsSection = document.getElementById('skills');
+      if (skillsSection) {
+        skillObserver.observe(skillsSection);
+      }
+
+      // Error handling for IntersectionObserver
+      if (!window.IntersectionObserver) {
+        // Fallback for browsers that don't support IntersectionObserver
+        faders.forEach(fader => {
+          fader.classList.add('visible');
+        });
+        const progressBars = document.querySelectorAll('.progress-fill');
+        progressBars.forEach(bar => {
+          const width = bar.getAttribute('data-width');
+          if (width) {
+            setTimeout(() => {
+              bar.style.width = width + '%';
+            }, 500);
+          }
+        });
+      }
+
+      // Theme toggle functionality
+      const themeToggle = document.getElementById('theme-toggle');
+      if (!themeToggle) return;
+      
+      const html = document.documentElement;
+      const icon = themeToggle.querySelector('i');
+      if (!icon) return;
+
+      // Check for saved theme preference or default to dark
+      const currentTheme = localStorage.getItem('theme') || 'dark';
+      html.setAttribute('data-theme', currentTheme);
+      updateThemeIcon(currentTheme);
+
+      themeToggle.addEventListener('click', function() {
+        const currentTheme = html.getAttribute('data-theme');
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        
+        html.setAttribute('data-theme', newTheme);
+        localStorage.setItem('theme', newTheme);
+        updateThemeIcon(newTheme);
+      });
+
+      function updateThemeIcon(theme) {
+        if (theme === 'light') {
+          icon.className = 'fas fa-sun';
+        } else {
+          icon.className = 'fas fa-moon';
+        }
+      }
+
+      // Back to top functionality
+      const backToTopBtn = document.getElementById('back-to-top');
+      if (backToTopBtn) {
+        window.addEventListener('scroll', function() {
+          if (window.pageYOffset > 300) {
+            backToTopBtn.classList.add('visible');
+          } else {
+            backToTopBtn.classList.remove('visible');
+          }
+        });
+
+        backToTopBtn.addEventListener('click', function() {
+          window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+          });
+        });
+      }
+
+      // Mobile menu functionality
+      const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+      const navMenu = document.getElementById('nav-menu');
+      if (!mobileMenuToggle || !navMenu) return;
+      
+      const menuIcon = mobileMenuToggle.querySelector('i');
+      if (!menuIcon) return;
+
+      mobileMenuToggle.addEventListener('click', function() {
+        const isActive = navMenu.classList.toggle('active');
+        mobileMenuToggle.setAttribute('aria-expanded', isActive);
+        if (isActive) {
+          menuIcon.className = 'fas fa-times';
+        } else {
+          menuIcon.className = 'fas fa-bars';
+        }
+      });
+
+      // Close mobile menu when clicking outside
+      document.addEventListener('click', function(e) {
+        if (!navMenu.contains(e.target) && !mobileMenuToggle.contains(e.target)) {
+          navMenu.classList.remove('active');
+          mobileMenuToggle.setAttribute('aria-expanded', 'false');
+          menuIcon.className = 'fas fa-bars';
+        }
+      });
+
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            // Close mobile menu if open
+            navMenu.classList.remove('active');
+            mobileMenuToggle.setAttribute('aria-expanded', 'false');
+            menuIcon.className = 'fas fa-bars';
+            
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        });
+      });
+
+      // Handle contact form submission
+      const contactForm = document.getElementById('contact-form');
+      if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          const name = this.querySelector('input[name="name"]').value.trim();
+          const email = this.querySelector('input[name="email"]').value.trim();
+          const message = this.querySelector('textarea[name="message"]').value.trim();
+          
+          // Basic validation
+          if (!name || !email || !message) {
+            alert('Vui lòng điền đầy đủ thông tin!');
+            return;
+          }
+          
+          // Email validation
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(email)) {
+            alert('Vui lòng nhập địa chỉ email hợp lệ!');
+            return;
+          }
+          
+          try {
+            // Encode message to handle special characters
+            const encodedMessage = encodeURIComponent(message);
+            const mailtoLink = `mailto:tranchikienk39@gmail.com?subject=Lời nhắn từ ${encodeURIComponent(name)}&cc=${encodeURIComponent(email)}&body=${encodedMessage}`;
+            
+            // Open mail client
+            window.location.href = mailtoLink;
+            
+            // Reset form and show confirmation
+            this.reset();
+            alert('Cảm ơn bạn đã gửi lời nhắn! Email của bạn đã được mở.');
+          } catch (error) {
+            console.error('Error submitting form:', error);
+            alert('Có lỗi xảy ra. Vui lòng thử lại sau!');
+          }
+        });
+      }
+
+      // Typing animation
+      const typingText = document.querySelector('.typing-text');
+      if (typingText) {
+        const text = typingText.textContent;
+        typingText.textContent = '';
+        let i = 0;
+        
+        function typeWriter() {
+          if (i < text.length) {
+            typingText.textContent += text.charAt(i);
+            i++;
+            setTimeout(typeWriter, 100);
+          }
+        }
+        
+        setTimeout(typeWriter, 1000);
+      }
+    });
+
+    // YouTube links - Videos will open in new tab
+    // This avoids embedding restrictions and Error 153
+
+    // Initialize lightbox
+    if (typeof lightbox !== 'undefined') {
+      lightbox.option({
+        'resizeDuration': 200,
+        'wrapAround': true,
+        'albumLabel': 'Ảnh %1 / %2'
+      });
+    } else {
+      console.warn('Lightbox library not loaded');
+    }
+  </script>
+</body>
+</html>
